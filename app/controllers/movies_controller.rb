@@ -3,9 +3,9 @@ class MoviesController < ApplicationController
 
   # GET /movies or /movies.json
   def index
-    sort_by = params[:sort_by] || "id"
-    @movies = Movie.order(sort_by)
+    @movies = Movie.sorting_by(params[:header])
   end
+  
 
   # GET /movies/1 or /movies/1.json
   def show
