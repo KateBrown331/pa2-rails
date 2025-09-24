@@ -6,15 +6,16 @@
 
 <table id="movies">
 <tr>
-  <th>Title</th>
-  <th>Rating</th>
-  <th>Release Date</th>
+  <th><%= link_to "Title", movies_path(sort_by: "title")%></th>
+  <th><%= link_to "Rating", movies_path(sort_by: "rating")%></th>
+  <th><%= link_to "Release Date", movies_path(sort_by: "release_date")%></th>
   <th></th>
 </tr>
-
+<tbody>
 <% @movies.each do |movie| %>
     <%= render movie %>
   <% end %>
+</tbody>
 </table>
 
 

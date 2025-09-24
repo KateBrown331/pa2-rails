@@ -3,6 +3,9 @@ class MoviesController < ApplicationController
 
   # GET /movies or /movies.json
   def index
+    if params[:sort_by]
+      puts("Clicked header #{params[:sort_by]}.")
+    end
     @movies = Movie.all
   end
 
