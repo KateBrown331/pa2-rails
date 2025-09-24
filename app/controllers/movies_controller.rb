@@ -3,10 +3,8 @@ class MoviesController < ApplicationController
 
   # GET /movies or /movies.json
   def index
-    if params[:sort_by]
-      puts("Clicked header #{params[:sort_by]}.")
-    end
-    @movies = Movie.all
+    sort_by = params[:sort_by] || "id"
+    @movies = Movie.order(sort_by)
   end
 
   # GET /movies/1 or /movies/1.json
