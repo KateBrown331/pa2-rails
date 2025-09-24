@@ -20,9 +20,15 @@ more_movies = [
   {:title => 'Nomadland', :rating => 'R',
     :release_date => '19-Feb-2021'},
   {:title => 'CODA', :rating => 'PG-13',
-    :release_date => '13-Aug-2021'}
+    :release_date => '13-Aug-2021'},
+  {:title => 'Spider-Man', :rating => 'PG-13',
+    :release_date => '3-May-2002'},
+  {:title => 'John Wick', :rating => 'R',
+    :release_date => '6-Aug-2005'},
+  {:title => 'Encanto', :rating => 'PG',
+    :release_date => '24-Nov-2021'}
 ]
 
 more_movies.each do |movie|
-  Movie.create!(movie)
+  Movie.find_or_create_by!(movie)
 end
