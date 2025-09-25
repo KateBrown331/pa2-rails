@@ -1,3 +1,3 @@
 class Movie < ApplicationRecord
-    scope :sorting_by, ->(column = "id") {order(column)}
+    scope :sorting_by, ->(column = "id", direction = "asc") {order(Arel.sql("#{column} #{direction}"))}
 end

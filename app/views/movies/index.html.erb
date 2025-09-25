@@ -6,9 +6,9 @@
 
 <table id="movies">
 <tr>
-  <th><%= link_to "Title", movies_path(header: "title")%></th>
-  <th><%= link_to "Rating", movies_path(header: "rating")%></th>
-  <th><%= link_to "Release Date", movies_path(header: "release_date")%></th>
+  <th><%= link_to "Title", movies_path(header: "title", direction: swap_direction("title"))%></th>
+  <th><%= link_to "Rating", movies_path(header: "rating", direction: swap_direction("rating"))%></th>
+  <th><%= link_to "Release Date", movies_path(header: "release_date", direction: swap_direction("release_date"))%></th>
   <th></th>
 </tr>
 <tbody>
