@@ -8,3 +8,34 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffffdb;
+  margin: 0;
+  padding: 100px;
+}
+
+th {
+    text-align: left;
+    background:rgb(187, 192, 250);
+    font-size: 1.3em;
+    padding: 10px;
+}
+
+td {
+    background:rgb(244, 245, 255);
+    padding: 15px;
+}
+
+.header_link a{
+    text-decoration: none;
+    color: rgb(64, 68, 108);
+}
+
+.highlight.desc {
+    background: rgb(226, 217, 237);
+}
+
+.highlight.asc {
+    background: rgb(232, 230, 255);
+}

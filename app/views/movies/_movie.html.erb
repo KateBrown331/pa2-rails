@@ -1,6 +1,6 @@
 <tr id="<%= dom_id movie %>">
-  <td><%= movie.title %></td>
-  <td><%= movie.rating %></td>
-  <td><%= movie.release_date %></td>
-  <td><%= link_to "Show this movie", movie %></td>
+  <td class="<%='highlight' if @column=='title'%> <%='asc' if @direction=='asc'%> <%='desc' if @direction=='desc'%>"><%= movie.title %></td>
+  <td class="<%='highlight' if @column=='rating'%> <%='asc' if @direction=='asc'%> <%='desc' if @direction=='desc'%>"><%= movie.rating %></td>
+  <td class="<%='highlight' if @column=='release_date'%> <%='asc' if @direction=='asc'%> <%='desc' if @direction=='desc'%>>"><%= movie.release_date %></td>
+  <td ><%= link_to "Show this movie", movie %></td>
 </tr>

@@ -6,13 +6,13 @@
 
 <table id="movies">
 <tr>
-  <th><%= link_to "Title", movies_path(header: "title", direction: swap_direction("title"))%></th>
-  <th><%= link_to "Rating", movies_path(header: "rating", direction: swap_direction("rating"))%></th>
-  <th><%= link_to "Release Date", movies_path(header: "release_date", direction: swap_direction("release_date"))%></th>
-  <th></th>
+  <th class="header_link"><%= link_to "Title", movies_path(header: "title", direction: swap_direction("title"))%></th>
+  <th class="header_link"><%= link_to "Rating", movies_path(header: "rating", direction: swap_direction("rating"))%></th>
+  <th class="header_link"><%= link_to "Release Date", movies_path(header: "release_date", direction: swap_direction("release_date"))%></th>
+  <th class="header_link"></th>
 </tr>
 <tbody>
-<% @movies.each do |movie| %>
+<% @movies.each do |movie| %> 
     <%= render movie %>
   <% end %>
 </tbody>

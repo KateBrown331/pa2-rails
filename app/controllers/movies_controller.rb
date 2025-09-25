@@ -5,7 +5,9 @@ class MoviesController < ApplicationController
   def index
     session[:header] = params[:header] if params[:header].present?
     session[:direction] = params[:direction] if params[:direction].present?
-    @movies = Movie.sorting_by(params[:header] || session[:header] , params[:direction] || session[:direction])
+    @column = params[:header] || session[:header]
+    @direction = params[:direction] || session[:direction]
+    @movies = Movie.sorting_by(@column, @direction)
   end
 
   # GET /movies/1 or /movies/1.json
