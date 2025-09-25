@@ -15,6 +15,15 @@ body {
   padding: 100px;
 }
 
+div {
+    padding: 50px;
+    background:rgb(244, 245, 255);
+}
+p {
+    padding: 50px;
+    background:rgb(244, 245, 255);
+}
+
 th {
     text-align: left;
     background:rgb(187, 192, 250);
@@ -39,3 +48,12 @@ td {
 .highlight.asc {
     background: rgb(232, 230, 255);
 }
+
+th.sorted.asc::after {
+    content: '\25B2';
+}
+ 
+th.sorted.desc::after {
+    content: '\25BC';
+}
+ 

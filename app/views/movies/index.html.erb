@@ -6,9 +6,9 @@
 
 <table id="movies">
 <tr>
-  <th class="header_link"><%= link_to "Title", movies_path(header: "title", direction: swap_direction("title"))%></th>
-  <th class="header_link"><%= link_to "Rating", movies_path(header: "rating", direction: swap_direction("rating"))%></th>
-  <th class="header_link"><%= link_to "Release Date", movies_path(header: "release_date", direction: swap_direction("release_date"))%></th>
+  <th class="header_link <%='sorted' if @column=='title'%> <%='asc' if @direction=='asc'%> <%='desc' if @direction=='desc'%>"><%= link_to "Title", movies_path(header: "title", direction: swap_direction("title"))%></th>
+  <th class="header_link <%='sorted' if @column=='rating'%> <%='asc' if @direction=='asc'%> <%='desc' if @direction=='desc'%>"><%= link_to "Rating", movies_path(header: "rating", direction: swap_direction("rating"))%></th>
+  <th class="header_link <%='sorted' if @column=='release_date'%> <%='asc' if @direction=='asc'%> <%='desc' if @direction=='desc'%>"><%= link_to "Release Date", movies_path(header: "release_date", direction: swap_direction("release_date"))%></th>
   <th class="header_link"></th>
 </tr>
 <tbody>
